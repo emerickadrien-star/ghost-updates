@@ -1,0 +1,9 @@
+{
+  "version": "1.0.2",
+  "installer": 1,
+  "file": "ghost-1.0.2.bin",
+  "size": 6838389,
+  "sha512": "d1d1fe9af486489ce606dc6882f4621777f4ace14427e4a6766e05d2645d9fda48fa24f769733a069d0f7cd39cb6505c79b6412a7589d095a66b96c006e7b62e",
+  "notes": "Un message confirme maintenant chaque mise à jour.",
+  "signature": "PZKsHG97U5x41D80KLfHNEO67kMsPakWtKKuAJEhNjNhjVD1Q7Qo9bwLGpOu2dgPYEKAZUYJ/1+1cwpGh93KCg=="
+}
